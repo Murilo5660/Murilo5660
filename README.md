@@ -2,7 +2,7 @@
 
 # 👋 Olá, eu sou o Murilo Ferreira
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2596BE&width=700&lines=🎓+Estudante+de+Desenvolvimento+de+Sistemas;💻+Focado+em+Back-end+e+Software;🗄️+Banco+de+Dados+e+APIs;🚀+Construindo+projetos+e+evoluindo+sempre" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2596BE&width=700&lines=🎓+Estudante+de+Análise+e+Desenvolvimento+de+Sistemas;💻+Focado+em+Back-end+e+Desenvolvimento+de+Software;🗄️+Banco+de+Dados+e+APIs;🚀+Construindo+projetos+e+evoluindo+sempre" />
 
 </div>
 
